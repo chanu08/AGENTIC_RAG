@@ -1,0 +1,3 @@
+# The offline command-line implementation uses the Python standard library.
+notebook>=7,<8
+ipykernel>=6,<8
